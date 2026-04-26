@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Tree! - Quiz Botanico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>GUESS THE TREE!</h1>
+            <p id="feedback">Riconosci l'albero dalle sue caratteristiche</p>
+        </header>
+
+        <main id="game-board">
+            <div class="feature-card" id="feature-display">
+                <span class="label" id="feature-name">Caratteristica</span>
+                <p id="feature-value">Clicca su "Inizia Partita" per giocare</p>
+            </div>
+
+            <div class="options-grid" id="options-container">
+                </div>
+
+            <div class="controls">
+                <button id="btn-more" class="secondary-btn" disabled>Altra caratteristica</button>
+                <button id="btn-start" class="primary-btn">Inizia Partita</button>
+            </div>
+        </main>
+
+        <div id="status-message" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
